@@ -1,0 +1,95 @@
+{
+  "title": "《부적을 태우고 데이터를 켜다》 판매 자동화 실행 계획",
+  "generated_at": "2026-07-31T18:09:18.106048",
+  "project_root": "/home/user/jamagong",
+  "book_info": {
+    "title_ko": "부적을 태우고 데이터를 켜다",
+    "title_en": "Turn Off Rumors, Turn On Data",
+    "subtitle": "생년월일시 오행 분석으로 만나는 전국 사찰 매칭의 과학",
+    "author": "제운 박충호 (잼공 연구소)",
+    "publisher": "잼공 연구소 · 잼공인연사찰",
+    "isbn": "TBD",
+    "pages": 300,
+    "publication_date": "2026-08-01",
+    "description_ko": "사주 좋다더라만 해줬던 세상과의 결별.\n당신의 오행 분포와 전국 사찰의 성향을 겹쳐 3분 만에 인연사찰을 찾는 '과학의 기술'\n\n- 5대 특허 기술 + 17,497곳 사찰 DB\n- 검증 가능한 오행 분석 체계\n- 데이터로 근거하는 개운법"
+  },
+  "pricing_strategy": {
+    "base_price": 9900,
+    "promo_price": 6900,
+    "promo_duration_days": 14,
+    "premium_price": 14900,
+    "price_increment_per_sale": 1000,
+    "max_price": 25000
+  },
+  "execution_phases": {
+    "phase_1": {
+      "name": "메타데이터 구성",
+      "duration": "1일",
+      "status": "완료",
+      "output": "book_metadata.json"
+    },
+    "phase_2": {
+      "name": "플랫폼 등록",
+      "duration": "3-5일",
+      "status": "준비됨",
+      "channels": [
+        "kyobo",
+        "ridi",
+        "yes24",
+        "aladin"
+      ],
+      "output": "platform_registration_plan.json"
+    },
+    "phase_3": {
+      "name": "SNS 콘텐츠 배포",
+      "duration": "4주 진행",
+      "status": "준비됨",
+      "output": "content_strategy.json"
+    },
+    "phase_4": {
+      "name": "광고 자동화",
+      "duration": "4주 진행",
+      "status": "준비됨",
+      "output": "advertising_plan.json"
+    }
+  },
+  "financial_projections": {
+    "scenario_conservative": {
+      "description": "보수적 시나리오 (월 300부 판매)",
+      "units_month_1": 300,
+      "units_month_2": 500,
+      "units_month_3": 800,
+      "revenue_month_1": 2970000,
+      "revenue_month_3_cumulative": 15840000
+    },
+    "scenario_optimistic": {
+      "description": "낙관적 시나리오 (월 1,000부 판매)",
+      "units_month_1": 1000,
+      "units_month_2": 1500,
+      "units_month_3": 2000,
+      "revenue_month_1": 9900000,
+      "revenue_month_3_cumulative": 44550000
+    }
+  },
+  "risks_and_mitigations": [
+    {
+      "risk": "플랫폼 승인 지연",
+      "mitigation": "사전에 모든 메타데이터 완벽 준비, 고객센터 사전 연락"
+    },
+    {
+      "risk": "낮은 초기 판매량",
+      "mitigation": "인플루언서 협력, 초기 프로모션 강화"
+    },
+    {
+      "risk": "광고 ROI 부진",
+      "mitigation": "A/B 테스트를 통한 지속적 최적화"
+    }
+  ],
+  "next_steps": [
+    "1. 각 플랫폼별 셀프 퍼블리싱 계정 확인/준비",
+    "2. ISBN 발급 (미지정 시)",
+    "3. 플랫폼별 등록 양식 작성",
+    "4. SNS 계정 및 광고 계정 준비",
+    "5. 일일 모니터링 & 리포트 시작"
+  ]
+}

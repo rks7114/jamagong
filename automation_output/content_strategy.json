@@ -1,0 +1,67 @@
+{
+  "week_1": {
+    "theme": "론칭 준비 & 기대감 조성",
+    "posts": [
+      {
+        "platform": [
+          "instagram",
+          "facebook"
+        ],
+        "type": "teaser",
+        "content": "300억 원 규모, 전국 17,497곳 사찰 DB가 담긴 책이 나옵니다. '좋다더라'에서 벗어나 데이터로 당신의 인연사찰을 찾아보세요.",
+        "hashtags": [
+          "#부적을태우고데이터를켜다",
+          "#데이터기반사주",
+          "#인연사찰"
+        ]
+      },
+      {
+        "platform": [
+          "twitter"
+        ],
+        "type": "snippet",
+        "content": "오행이 미신? 아니다. 오행은 관계의 언어다. 木火土金水의 균형으로 당신의 기도 도량을 찾는 '과학의 기술'"
+      }
+    ]
+  },
+  "week_2": {
+    "theme": "론칭 + 초기 프로모",
+    "posts": [
+      {
+        "platform": [
+          "all"
+        ],
+        "type": "announcement",
+        "content": "🎉 출시 기념: 첫 2주 한정 6,900원 (정가 9,900원) 📖 지금 구매: [링크]",
+        "visual": "cover.png"
+      },
+      {
+        "platform": [
+          "instagram"
+        ],
+        "type": "carousel",
+        "content": "책의 5가지 핵심 내용을 슬라이드로 설명",
+        "count": 5
+      }
+    ]
+  },
+  "week_3_4": {
+    "theme": "리뷰/입소문 활용",
+    "posts": [
+      {
+        "platform": [
+          "all"
+        ],
+        "type": "review_highlight",
+        "content": "구매자 리뷰: '처음으로 사주가 과학처럼 느껴졌어요'"
+      },
+      {
+        "platform": [
+          "youtube"
+        ],
+        "type": "explainer_video",
+        "content": "오행의 5대 특허 기술 설명 (5분)"
+      }
+    ]
+  }
+}

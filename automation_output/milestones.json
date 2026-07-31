@@ -1,0 +1,58 @@
+{
+  "title": "판매 마일스톤 및 이벤트",
+  "tracking_start": "2026-07-31T18:10:49.531674",
+  "critical_milestones": [
+    {
+      "milestone": "공식 출시",
+      "date": "2026-08-07",
+      "dependencies": [
+        "플랫폼 승인 4/4 완료",
+        "표지 및 메타데이터 최종 검수",
+        "론칭 PR 준비"
+      ],
+      "success_criteria": "4개 채널 동시 판매 시작",
+      "impact": "브랜드 론칭"
+    },
+    {
+      "milestone": "100만원 달성",
+      "estimated_date": "2026-08-14",
+      "expected_units": 130,
+      "key_activities": "초기 프로모 + SNS 마케팅",
+      "impact": "초기 성공 신호"
+    },
+    {
+      "milestone": "1,000만원 달성",
+      "estimated_date": "2026-09-14",
+      "expected_units": 1000,
+      "key_activities": "플랫폼 알고리즘 진입",
+      "impact": "추천 가시성 증대"
+    },
+    {
+      "milestone": "5,000부 판매",
+      "estimated_date": "2026-10-29",
+      "revenue": 49500000,
+      "key_activities": "광고 + 리뷰 입소문",
+      "impact": "베스트셀러 진입 가능"
+    }
+  ],
+  "promotional_milestones": [
+    {
+      "event": "론칭 프로모션",
+      "duration": "2주",
+      "discount": "30% (9,900원 → 6,900원)",
+      "target_impact": "초기 200-300부 판매"
+    },
+    {
+      "event": "한달 기념 이벤트",
+      "date": "2026-09-06",
+      "promotion": "10% 추가 할인 + 사찰 순례 가이드 무료",
+      "target_impact": "100-150부 추가 판매"
+    },
+    {
+      "event": "3달 기념 세일",
+      "date": "2026-11-05",
+      "promotion": "봄 시즌 특가 + 번들 판매",
+      "target_impact": "200-300부 판매"
+    }
+  ]
+}

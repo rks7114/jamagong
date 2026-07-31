@@ -1,0 +1,91 @@
+{
+  "forecast_date": "2026-07-31T18:10:00.825608",
+  "forecast_period": "3개월",
+  "scenarios": {
+    "conservative": {
+      "description": "보수적 시나리오 (기본적 마케팅)",
+      "month_1": {
+        "units": 300,
+        "price": 9900,
+        "gross": 2970000,
+        "net": 2079000
+      },
+      "month_2": {
+        "units": 500,
+        "price": 11000,
+        "gross": 5500000,
+        "net": 3850000
+      },
+      "month_3": {
+        "units": 800,
+        "price": 12000,
+        "gross": 9600000,
+        "net": 6720000
+      },
+      "total_units": 1600,
+      "total_gross": 18070000,
+      "total_net": 12649000
+    },
+    "optimistic": {
+      "description": "낙관적 시나리오 (강력한 마케팅)",
+      "month_1": {
+        "units": 800,
+        "price": 9900,
+        "gross": 7920000,
+        "net": 5544000
+      },
+      "month_2": {
+        "units": 1500,
+        "price": 12000,
+        "gross": 18000000,
+        "net": 12600000
+      },
+      "month_3": {
+        "units": 2500,
+        "price": 14000,
+        "gross": 35000000,
+        "net": 24500000
+      },
+      "total_units": 4800,
+      "total_gross": 60920000,
+      "total_net": 42644000
+    },
+    "aggressive": {
+      "description": "공격적 시나리오 (윤자동 수준)",
+      "month_1": {
+        "units": 1500,
+        "price": 9900,
+        "gross": 14850000,
+        "net": 10395000
+      },
+      "month_2": {
+        "units": 3000,
+        "price": 12000,
+        "gross": 36000000,
+        "net": 25200000
+      },
+      "month_3": {
+        "units": 5000,
+        "price": 15000,
+        "gross": 75000000,
+        "net": 52500000
+      },
+      "total_units": 9500,
+      "total_gross": 125850000,
+      "total_net": 88095000
+    }
+  },
+  "key_assumptions": [
+    "프로모션 가격: 처음 2주 6,900원",
+    "정상 가격: 9,900원 (이후 상승)",
+    "평균 수수료: 30%",
+    "플랫폼 승인: 일주일 이내",
+    "광고 ROI: 클릭당 평균 전환율 2-5%"
+  ],
+  "breakeven_analysis": {
+    "daily_ad_spend": 80000,
+    "monthly_ad_spend": 2400000,
+    "required_units_breakeven": 346,
+    "required_revenue": 3428571.4285714286
+  }
+}

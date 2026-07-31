@@ -1,0 +1,108 @@
+{
+  "report_date": "2026-07-31",
+  "generated_at": "2026-07-31T18:10:00.824612",
+  "book_title": "부적을 태우고 데이터를 켜다",
+  "phase": "Phase 1: 론칭 준비",
+  "status": "준비 완료",
+  "tasks_completed_today": [
+    "✅ 책 메타데이터 구성",
+    "✅ 플랫폼 등록 계획 수립",
+    "✅ SNS 콘텐츠 전략 작성",
+    "✅ 광고 자동화 계획 수립",
+    "✅ 최종 실행 리포트 생성"
+  ],
+  "platforms_status": {
+    "kyobo": {
+      "name": "교보문고",
+      "status": "준비됨",
+      "next_action": "계정 로그인 및 ISBN 확인",
+      "estimated_approval_days": 3
+    },
+    "ridi": {
+      "name": "리디북스",
+      "status": "준비됨",
+      "next_action": "셀프 퍼블리싱 신청",
+      "estimated_approval_days": 2
+    },
+    "yes24": {
+      "name": "YES24",
+      "status": "준비됨",
+      "next_action": "저자 계정 생성",
+      "estimated_approval_days": 1
+    }
+  },
+  "content_calendar": {
+    "week_1": {
+      "theme": "기대감 조성",
+      "posts_planned": 3,
+      "posts_published": 0,
+      "status": "스케줄됨"
+    },
+    "week_2": {
+      "theme": "공식 론칭",
+      "posts_planned": 4,
+      "posts_published": 0,
+      "status": "예정됨"
+    }
+  },
+  "financial_forecast": {
+    "scenario": "보수적 시나리오",
+    "month_1_projection": {
+      "units": 300,
+      "avg_price": 9900,
+      "gross_revenue": 2970000,
+      "commission": 891000.0,
+      "net_revenue": 2078999.9999999998
+    },
+    "3month_cumulative": {
+      "units": 1600,
+      "avg_revenue": 15840000,
+      "net_after_commission": 11088000.0
+    }
+  },
+  "advertising_spend": {
+    "google_ads_daily": 50000,
+    "facebook_daily": 30000,
+    "total_daily": 80000,
+    "week_1_budget": 560000,
+    "status": "대기 중"
+  },
+  "kpis": [
+    {
+      "metric": "플랫폼 승인 완료율",
+      "target": "3/4 채널 (75%)",
+      "deadline": "2026-08-07"
+    },
+    {
+      "metric": "초기 판매량",
+      "target": "300부 (Month 1)",
+      "deadline": "2026-08-30"
+    },
+    {
+      "metric": "SNS 도달율",
+      "target": "10,000+ 노출",
+      "deadline": "2026-08-14"
+    }
+  ],
+  "risks_today": [
+    {
+      "risk": "플랫폼 계정 준비 지연",
+      "severity": "중",
+      "action": "오늘 중 모든 계정 로그인 확인"
+    }
+  ],
+  "opportunities": [
+    {
+      "opportunity": "인플루언서 협력",
+      "impact": "초기 판매량 30% 증대 가능",
+      "action": "이번 주 중 섭외 이메일 발송"
+    }
+  ],
+  "tomorrow_priorities": [
+    "1. 교보문고 셀프 퍼블리싱 계정 활성화",
+    "2. ISBN 발급 (미지정 시)",
+    "3. 표지 이미지 최종 검수 (cover.png)",
+    "4. SNS 첫 포스트 스케줄링"
+  ],
+  "notes": "모든 자동화 계획이 정상적으로 준비되었습니다. 내일부터 플랫폼별 등록 시작."
+}

@@ -1,0 +1,79 @@
+{
+  "title": "《부적을 태우고 데이터를 켜다》 분기별 판매 목표",
+  "created_at": "2026-07-31T18:10:49.530897",
+  "launch_date": "2026-08-07",
+  "q1_targets": {
+    "period": "2026-08 ~ 2026-10",
+    "primary_goal": "론칭 성공 및 기초 판매층 확보",
+    "target_units": 5000,
+    "target_revenue": 49500000,
+    "net_revenue": 34650000,
+    "milestones": {
+      "month_1": {
+        "goal": "빠른 론칭 및 초기 모멘텀",
+        "target_units": 1500,
+        "target_revenue": 14850000,
+        "channels": {
+          "kyobo": 450,
+          "ridi": 400,
+          "yes24": 350,
+          "aladin": 300
+        },
+        "key_activities": [
+          "4대 플랫폼 동시 출시",
+          "인플루언서 협력 (5-10명)",
+          "초기 프로모션 (6,900원)",
+          "SNS 집중 마케팅"
+        ]
+      },
+      "month_2": {
+        "goal": "마케팅 확대 및 판매 가속",
+        "target_units": 2000,
+        "target_revenue": 20000000,
+        "channels": {
+          "kyobo": 700,
+          "ridi": 600,
+          "yes24": 500,
+          "aladin": 200
+        },
+        "key_activities": [
+          "광고 예산 확대 (100K/일)",
+          "리뷰 기반 입소문",
+          "기도용품 연계 출시",
+          "YouTube 콘텐츠 확대"
+        ]
+      },
+      "month_3": {
+        "goal": "안정적 성장 및 재구매 유도",
+        "target_units": 1500,
+        "target_revenue": 14650000,
+        "channels": {
+          "kyobo": 600,
+          "ridi": 450,
+          "yes24": 300,
+          "aladin": 150
+        },
+        "key_activities": [
+          "이메일 마케팅 강화",
+          "독자 커뮤니티 구축",
+          "다음 권 프리뷰",
+          "신규 채널 추가"
+        ]
+      }
+    }
+  },
+  "h2_targets": {
+    "period": "2026-11 ~ 2026-12",
+    "primary_goal": "연말 성수기 활용 및 연간 목표 달성",
+    "target_units": 3000,
+    "target_revenue": 36000000,
+    "net_revenue": 25200000,
+    "strategy": "선물용 프로모션 + 연말 대할인"
+  },
+  "annual_total": {
+    "target_units": 8000,
+    "target_revenue": 85500000,
+    "net_revenue": 59850000,
+    "average_selling_price": 10687.5
+  }
+}

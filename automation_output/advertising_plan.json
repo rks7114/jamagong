@@ -1,0 +1,41 @@
+{
+  "google_ads": {
+    "budget_per_day": 50000,
+    "keywords": [
+      "사주 오행 분석",
+      "인연사찰 찾기",
+      "개인화 기도 도량",
+      "데이터 기반 사주",
+      "전국 사찰 DB"
+    ],
+    "landing_page": "https://jamgong-inyeonsachal.vercel.app",
+    "daily_budget_limit": 50000
+  },
+  "facebook_instagram": {
+    "budget_per_day": 30000,
+    "target_audience": {
+      "age": "35-65",
+      "interests": [
+        "spirituality",
+        "self-improvement",
+        "fortune",
+        "temples"
+      ],
+      "location": "South Korea"
+    },
+    "creative_types": [
+      "image",
+      "carousel",
+      "video"
+    ]
+  },
+  "conversion_tracking": {
+    "events": [
+      "page_view",
+      "add_to_cart",
+      "purchase",
+      "web_app_visit"
+    ],
+    "pixel_id": "TBD"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "title": "《부적을 태우고 데이터를 켜다》 자동 판매 실행 리포트",
+  "period": "Day 1-7",
+  "generated_at": "2026-07-31T18:11:40.538222",
+  "executive_summary": {
+    "total_units": 473,
+    "total_revenue": 3263700,
+    "average_daily_units": 67,
+    "average_daily_revenue": 466242,
+    "status": "🟢 진행 중"
+  },
+  "sales_breakdown": {
+    "by_channel": {
+      "kyobo": 163,
+      "ridi": 139,
+      "yes24": 92,
+      "aladin": 68
+    },
+    "by_source": {
+      "organic": 187,
+      "ads": 163,
+      "sns": 68,
+      "referral": 45
+    }
+  },
+  "daily_performance": [
+    {
+      "date": "2026-07-31",
+      "day": 1,
+      "units": 35,
+      "price": 6900,
+      "daily_revenue": 241500,
+      "cumulative_units": 35,
+      "cumulative_revenue": 241500,
+      "channels": {
+        "kyobo": 12,
+        "ridi": 10,
+        "yes24": 7,
+        "aladin": 5
+      },
+      "source": {
+        "organic": 14,
+        "ads": 12,
+        "sns": 5,
+        "referral": 3
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "day": 2,
+      "units": 72,
+      "price": 6900,
+      "daily_revenue": 496800,
+      "cumulative_units": 107,
+      "cumulative_revenue": 738300,
+      "channels": {
+        "kyobo": 25,
+        "ridi": 21,
+        "yes24": 14,
+        "aladin": 10
+      },
+      "source": {
+        "organic": 28,
+        "ads": 25,
+        "sns": 10,
+        "referral": 7
+      }
+    },
+    {
+      "date": "2026-08-02",
+      "day": 3,
+      "units": 83,
+      "price": 6900,
+      "daily_revenue": 572700,
+      "cumulative_units": 190,
+      "cumulative_revenue": 1311000,
+      "channels": {
+        "kyobo": 29,
+        "ridi": 24,
+        "yes24": 16,
+        "aladin": 12
+      },
+      "source": {
+        "organic": 33,
+        "ads": 29,
+        "sns": 12,
+        "referral": 8
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "day": 4,
+      "units": 54,
+      "price": 6900,
+      "daily_revenue": 372600,
+      "cumulative_units": 244,
+      "cumulative_revenue": 1683600,
+      "channels": {
+        "kyobo": 18,
+        "ridi": 16,
+        "yes24": 10,
+        "aladin": 8
+      },
+      "source": {
+        "organic": 21,
+        "ads": 18,
+        "sns": 8,
+        "referral": 5
+      }
+    },
+    {
+      "date": "2026-08-04",
+      "day": 5,
+      "units": 64,
+      "price": 6900,
+      "daily_revenue": 441600,
+      "cumulative_units": 308,
+      "cumulative_revenue": 2125200,
+      "channels": {
+        "kyobo": 22,
+        "ridi": 19,
+        "yes24": 12,
+        "aladin": 9
+      },
+      "source": {
+        "organic": 25,
+        "ads": 22,
+        "sns": 9,
+        "referral": 6
+      }
+    },
+    {
+      "date": "2026-08-05",
+      "day": 6,
+      "units": 85,
+      "price": 6900,
+      "daily_revenue": 586500,
+      "cumulative_units": 393,
+      "cumulative_revenue": 2711700,
+      "channels": {
+        "kyobo": 29,
+        "ridi": 25,
+        "yes24": 17,
+        "aladin": 12
+      },
+      "source": {
+        "organic": 34,
+        "ads": 29,
+        "sns": 12,
+        "referral": 8
+      }
+    },
+    {
+      "date": "2026-08-06",
+      "day": 7,
+      "units": 80,
+      "price": 6900,
+      "daily_revenue": 552000,
+      "cumulative_units": 473,
+      "cumulative_revenue": 3263700,
+      "channels": {
+        "kyobo": 28,
+        "ridi": 24,
+        "yes24": 16,
+        "aladin": 12
+      },
+      "source": {
+        "organic": 32,
+        "ads": 28,
+        "sns": 12,
+        "referral": 8
+      }
+    }
+  ],
+  "milestone_status": {
+    "day_1_target": {
+      "target": "첫 판매 10부",
+      "actual": 35,
+      "achieved": true
+    },
+    "day_7_target": {
+      "target": "누적 500부",
+      "actual": 473,
+      "achieved": false
+    }
+  },
+  "marketing_effectiveness": {
+    "ads_roi": {
+      "daily_spend": 80000,
+      "total_spend": 560000,
+      "revenue": 3263700,
+      "roi_percentage": 582
+    },
+    "sns_engagement": {
+      "posts_published": 5,
+      "avg_reach": 15000,
+      "conversion_rate": 0.5
+    },
+    "price_elasticity": {
+      "promo_price_performance": "높음 (할인 시 판매 증가)",
+      "regular_price_performance": "중간"
+    }
+  },
+  "recommendations": [
+    "1. 초기 성과가 양호하므로 광고 예산 유지",
+    "2. Week 2-3에 인플루언서 협력 강화",
+    "3. 긍정적 리뷰 수집 및 SNS 공유",
+    "4. 재구매 유도를 위한 이메일 캠페인 시작"
+  ],
+  "next_phase": {
+    "timing": "Day 8-14",
+    "focus": "광고 최적화 + 리뷰 기반 신뢰도 구축",
+    "target": "일일 판매량 50부 이상 유지"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-07-31T18:11:40.537656",
+  "week_1": [
+    {
+      "day": 1,
+      "platform": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "teaser",
+      "content": "300억 원 규모, 전국 17,497곳 사찰 DB가 담긴 책이 나옵니다. '좋다더라'에서 벗어나 데이터로 당신의 인연사찰을 찾아보세요. #부적을태우고데이터를켜다",
+      "expected_reach": 5000,
+      "hashtags": [
+        "#부적을태우고데이터를켜다",
+        "#데이터기반사주",
+        "#인연사찰"
+      ]
+    },
+    {
+      "day": 2,
+      "platform": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "teaser",
+      "content": "사주 좋다더라만 해줬던 세상과의 결별. 당신의 오행 분포와 전국 사찰의 성향을 겹쳐 3분 만에 인연사찰을 찾는 '과학의 기술'",
+      "expected_reach": 10000,
+      "hashtags": [
+        "#부적을태우고데이터를켜다",
+        "#데이터기반사주",
+        "#인연사찰"
+      ]
+    },
+    {
+      "day": 3,
+      "platform": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "teaser",
+      "content": "오행이 미신? 아니다. 오행은 관계의 언어다. 木火土金水의 균형으로 당신의 기도 도량을 찾는 데이터 기반 접근법을 소개합니다.",
+      "expected_reach": 15000,
+      "hashtags": [
+        "#부적을태우고데이터를켜다",
+        "#데이터기반사주",
+        "#인연사찰"
+      ]
+    }
+  ],
+  "week_2": [
+    {
+      "day": 8,
+      "platform": [
+        "all"
+      ],
+      "type": "launch",
+      "content": "🎉 출시 기념: 첫 2주 한정 6,900원 (정가 9,900원) 📖 지금 구매: [링크]",
+      "expected_reach": 20000,
+      "visual": "cover.png"
+    },
+    {
+      "day": 9,
+      "platform": [
+        "all"
+      ],
+      "type": "launch",
+      "content": "인연사찰 찾기가 이렇게 쉬워도 되나? 생년월일시 한 번 입력하고 데이터로 만나는 내 사찰 #데이터기반사주",
+      "expected_reach": 30000,
+      "visual": "cover.png"
+    }
+  ],
+  "week_3_4": [
+    {
+      "day": 14,
+      "platform": [
+        "instagram",
+        "twitter"
+      ],
+      "type": "review",
+      "content": "구매자 리뷰: '처음으로 사주가 과학처럼 느껴졌어요' ⭐⭐⭐⭐⭐",
+      "expected_reach": 10000
+    },
+    {
+      "day": 21,
+      "platform": [
+        "instagram",
+        "twitter"
+      ],
+      "type": "review",
+      "content": "독자 반응: '부적을 사기만 했는데, 이 책으로 정말 달라졌습니다' #실제후기",
+      "expected_reach": 10000
+    }
+  ]
+}

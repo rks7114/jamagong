@@ -1,0 +1,48 @@
+{
+  "week": "2026-07-27 ~ 2026-08-02",
+  "report_type": "Weekly Summary",
+  "generated_at": "2026-07-31T18:10:00.825314",
+  "week_highlights": [
+    "✨ 판매 자동화 에이전트 완성",
+    "✨ 4가지 자동화 Phase 설계 완료",
+    "✨ 플랫폼별 등록 계획 수립",
+    "✨ 마케팅 전략 체계화"
+  ],
+  "sales_performance": {
+    "total_units": 0,
+    "total_revenue": 0,
+    "by_platform": {
+      "kyobo": 0,
+      "ridi": 0,
+      "yes24": 0,
+      "aladin": 0
+    }
+  },
+  "channel_analysis": {
+    "google_ads": {
+      "spend": 350000,
+      "impressions": 0,
+      "clicks": 0,
+      "conversions": 0,
+      "status": "대기 중"
+    },
+    "sns": {
+      "posts": 0,
+      "engagement_rate": 0,
+      "reach": 0,
+      "status": "준비됨"
+    }
+  },
+  "next_week_plan": [
+    "Phase 2 시작: 플랫폼별 실제 등록",
+    "SNS 콘텐츠 발행 시작",
+    "광고 캠페인 활성화",
+    "일일 모니터링 시스템 활성화"
+  ],
+  "metrics_to_watch": [
+    "플랫폼 승인 진행률",
+    "SNS 도달 수",
+    "웹사이트 트래픽",
+    "광고 ROI"
+  ]
+}

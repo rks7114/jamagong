@@ -1,0 +1,73 @@
+{
+  "title": "판매 성과 KPI 대시보드",
+  "update_frequency": "일일",
+  "base_kpis": [
+    {
+      "kpi": "총 판매량",
+      "unit": "부",
+      "target_q1": 5000,
+      "tracking_method": "플랫폼별 API + 수동 확인",
+      "weight": 30,
+      "alert_threshold": 0.8
+    },
+    {
+      "kpi": "총 매출액",
+      "unit": "원",
+      "target_q1": 49500000,
+      "tracking_method": "정산액 합계",
+      "weight": 30
+    },
+    {
+      "kpi": "채널 다양성",
+      "unit": "점수",
+      "target": 4,
+      "metric": "4대 채널 판매 비중",
+      "ideal_distribution": {
+        "kyobo": 0.35,
+        "ridi": 0.3,
+        "yes24": 0.2,
+        "aladin": 0.15
+      }
+    },
+    {
+      "kpi": "고객 리뷰 평점",
+      "unit": "점",
+      "target": 4.5,
+      "min_reviews": 50,
+      "tracking_method": "플랫폼별 평점 수집"
+    },
+    {
+      "kpi": "웹사이트 전환율",
+      "unit": "%",
+      "target": 2.5,
+      "baseline": 0.5,
+      "tracking_method": "Google Analytics"
+    }
+  ],
+  "secondary_kpis": [
+    {
+      "kpi": "광고 ROI",
+      "unit": "%",
+      "target": 300,
+      "alert_if_below": 200
+    },
+    {
+      "kpi": "SNS 도달",
+      "unit": "명",
+      "target": 100000,
+      "main_channel": "Instagram"
+    },
+    {
+      "kpi": "이메일 구독자",
+      "unit": "명",
+      "target": 5000,
+      "open_rate_target": 0.25
+    },
+    {
+      "kpi": "재구매율",
+      "unit": "%",
+      "target": 15,
+      "tracked_from": "month_2"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "korean": {
+    "title": "부적을 태우고 데이터를 켜다",
+    "subtitle": "생년월일시 오행 분석으로 만나는 전국 사찰 매칭의 과학",
+    "author": "제운 박충호 (잼공 연구소)",
+    "publisher": "잼공 연구소 · 잼공인연사찰",
+    "description": "사주 좋다더라만 해줬던 세상과의 결별.\n당신의 오행 분포와 전국 사찰의 성향을 겹쳐 3분 만에 인연사찰을 찾는 '과학의 기술'\n\n- 5대 특허 기술 + 17,497곳 사찰 DB\n- 검증 가능한 오행 분석 체계\n- 데이터로 근거하는 개운법",
+    "keywords": [
+      "사주",
+      "오행",
+      "기도",
+      "사찰",
+      "데이터",
+      "매칭",
+      "인연",
+      "개운"
+    ],
+    "category": "종교/영성 > 동양철학",
+    "price": 9900,
+    "promo_price": 6900
+  },
+  "english": {
+    "title": "Turn Off Rumors, Turn On Data",
+    "subtitle": "생년월일시 오행 분석으로 만나는 전국 사찰 매칭의 과학",
+    "author": "제운 박충호 (잼공 연구소)",
+    "publisher": "잼공 연구소 · 잼공인연사찰",
+    "description": "Find your temple destiny through data-driven analysis of the Five Elements (木火土金水)",
+    "keywords": [
+      "fortune",
+      "temple",
+      "data science",
+      "east asian philosophy",
+      "matching"
+    ],
+    "category": "Religion & Spirituality > Eastern Philosophy",
+    "price": 9900
+  }
+}
